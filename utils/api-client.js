@@ -1,7 +1,7 @@
 import Taro from "@tarojs/taro";
 import { upload, post, get, put } from './request';
 
-export const baseUrl = 'https://xiaozhaoxia.a.2009xc.com';
+export const baseUrl = '自己的服务器IP';
 export const loginUrl = baseUrl + '/api/common/Login';
 export const wxLoginUrl = baseUrl + '/api/miniapp/Auth/WxLogin'; 
 export const uploadUrl = baseUrl + '/api/common/Upload';
